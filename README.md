@@ -16,9 +16,11 @@
 
 ## 🌐 在线演示
 
-👉 [novel-site-6ba.pages.dev](https://novel-site-6ba.pages.dev)
+👉 [novel.modu.ink](https://novel.modu.ink)
 
-支持 GitHub 登录体验 demo 管理员功能（GitHub 账号需创建满 7 天）。
+演示站收录中国古典四大名著（《三国演义》《水浒传》《西游记》《红楼梦》）公版全文，可直接体验书架、阅读、搜索等功能；管理员后台仅对站点管理员开放。该实例由本项目通过 Docker + `wrangler pages dev` 本地运行时自托管（D1/R2 本地持久化），无需改动代码。
+
+> 备用演示：[novel-site-6ba.pages.dev](https://novel-site-6ba.pages.dev)（Cloudflare Pages 原版，支持 GitHub 登录体验 demo 管理员功能，GitHub 账号需创建满 7 天）。
 
 ## ✨ 功能特性
 
